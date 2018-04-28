@@ -13,3 +13,6 @@ initially when many companies start working on development their need for infras
 Terraform addresses issues identified above.
 Terraform not only provide IaaC facility for AWS but all other major [cloud providers](https://www.terraform.io/docs/providers/).
 
+## why not to use cloud formation?
+cloud formation is AWS service similar to Terraform but it is specific to AWS. 
+
