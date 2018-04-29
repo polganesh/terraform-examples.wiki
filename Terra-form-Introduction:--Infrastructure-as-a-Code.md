@@ -1,18 +1,14 @@
-# Introduction
-* Terraform is tool provided by HashiCorp for infrastructure automation
-* it is infrastructure as a code tool
+# Introduction 
+## Problem statement 
+Nowadays many organizations moving their applications to cloud distributed system. As application size grows it adds following challenges.  As application size increases  
+* Making changes in system infra is difficult. 
+* Time to market is slow. 
+* Reduces quality due to manual intervention. 
 
-## Why to write IaaC?
-it is trend now a days to write distributed applications on cloud (public,private,hybrid)
-initially when many companies start working on development their need for infrastructure is less but as application size grows they need to provision more and more infrastructure. this leads to following issue.
-* Changes in infrastructure become difficult. this leads to more time to market.
-* manual changes become difficult and error prone in system.
-* many times developers write infra specific code. if organization is using different cloud providers then it become difficult to use same code for other cloud providers.
-
-## Facilities provided by Terraform
-Terraform addresses issues identified above.
-Terraform not only provide IaaC facility for AWS but all other major [cloud providers](https://www.terraform.io/docs/providers/).
-
-## Why not to use cloud formation?
-cloud formation is AWS service similar to Terraform but it is specific to AWS. 
-
+## Solution 
+Terraform help us to reduce or remove these challenges  
+Help us to write infrastructure as a code. 
+* Consider we are using some cloud provider like AWS, Azure and we need to go to web console and install all things manually.  Terraform help us avoid doing manual work and manage it with the help of code i.e.  Automation of our infrastructure. 
+* We can make our infrastructure auditable. I.e. we can keep infrastructure history in version control tools like GIT. 
+ 
+ 
