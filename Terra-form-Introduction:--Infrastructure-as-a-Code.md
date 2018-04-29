@@ -20,4 +20,6 @@ Cloud formation provides the same facility but it is specific to AWS cloud. If a
 # Role of various tools like Ansible, Chef, Puppet, salt stack and Terraform.  
 
 # How to install terraform on windows? 
- 
+*  Download terraform from https://www.terraform.io/docs/providers/ 
+* Once installed add ‘path’ of its binary to path variable of the system. 
+* When terraform is installed on our machine we can create terraform configuration file (tf).in this file, we are maintaining all our infrastructure related code.
