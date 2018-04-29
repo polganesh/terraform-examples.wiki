@@ -17,7 +17,9 @@ Help us to write infrastructure as a code.
 ## Why not use cloud formation? 
 Cloud formation provides the same facility but it is specific to AWS cloud. If an organization has multiple cloud providers (e.g. Azure, AWS, and Google cloud platform) then managing these things is a bit difficult. Terraform provides a similar approach for all cloud providers with minimal difference. 
 
-# Role of various tools like Ansible, Chef, Puppet, salt stack and Terraform.  
+# Role of various tools like Ansible, Chef, Puppet, salt stack and Terraform. 
+
+![](https://github.com/polganesh/wiki-images/blob/master/terraform-examples/2.png) 
 
 # How to install terraform on windows? 
 *  Download terraform from https://www.terraform.io/docs/providers/ 
