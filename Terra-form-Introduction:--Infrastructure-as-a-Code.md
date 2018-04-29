@@ -9,6 +9,7 @@ Nowadays many organizations moving their applications to cloud distributed syste
 Terraform help us to reduce or remove these challenges  
 Help us to write infrastructure as a code. 
 * Consider we are using some cloud provider like AWS, Azure and we need to go to web console and install all things manually.  Terraform help us avoid doing manual work and manage it with the help of code i.e.  Automation of our infrastructure. 
-* We can make our infrastructure auditable. I.e. we can keep infrastructure history in version control tools like GIT. 
+* We can make our infrastructure auditable. I.e. we can keep infrastructure history in version control tools like GIT.
+![](https://github.com/polganesh/wiki-images/blob/master/terraform-examples/1.png) 
  
  
